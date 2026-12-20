@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Website </title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+
+  </head>
+  <body class="text-red-50  p-4 bg-gradient-to-br from-black via-slate-900 to-slate-800  font-sans antialiased overflow-x-hidden scroll-smooth">
+    
+<!-- header section -->
+  <header class = "sticky top-0 z-50  border-b border-slate-800 backdrop-blur text-white">
+
+<!-- NavBar -->
+    <nav class="max-w-6xl mx-auto px-2 sm:px-6 py-2 sm:py-3 flex flex-wrap items-center justify-between gap-2 sm:gap-3 md:gap-6  "> 
+    <div class="flex justify-start font-bold text-base sm:text-lg tracking-wide whitespace-nowrap"> 
+      <a href = "/"> SHARMIN</a>
+    </div>
+
+<!-- All links  -->
+
+<!-- Dekstop links (md and up)  -->
+    <div  class="hidden md:flex items-center justify-end gap-4 lg:gap-6 text-xs sm:text-sm lg:text-base font-medium" > 
+            <a href = "#home" class="whitespace-nowrap px-3 py-1.5  rounded-lg hover:bg-slate-800 hover:text-amber-300 transition"><i class="fa-solid fa-house"></i>Home</a>
+            <a href = "#about" class= "whitespace-nowrap px-3  py-1.5   rounded-lg hover:bg-slate-800 hover:text-amber-300 transition"> <i class="fa-solid fa-circle-info"></i>About</a>
+            <a href = "#skills"  class = "whitespace-nowrap px-3 py-1.5  rounded-lg hover:bg-slate-800 hover:text-amber-300 transition" ><i class="fa-solid fa-head-side-virus"></i>Skills</a>
+            <a href = "#projects" class = "whitespace-nowrap px-3 py-1.5 rounded-lg hover:bg-slate-800  hover:text-amber-300"><i class="fa-solid fa-bars-progress"></i>Projects</a>
+            <a href = "#contact"  class = "whitespace-nowrap px-3  py-1.5 rounded-lg hover:bg-slate-800 hover:text-amber-300"><i class="fa-solid fa-circle-user"></i>Contact</a>
+     </div>
+
+         <button 
+         type="button"
+         class="p-2 md:hidden rounded-lg hover:bg-slate-800 hover:text-amber-300 transition" 
+         onclick="toggleMobileMenu()"
+         aria-label="Toggle menu"
+         >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+    </nav>
+
+<!-- Mobile links (sm) -->
+    <div id = "mobile-menu"  class= " hidden md:hidden border-t border-slate-800 px-4 py-3 flex-col gap-2 text-sm"> 
+      <a href = "#home" onclick="handelMenu()"  class="whitespace-nowrap px-3 py-2 rounded-lg hover:bg-slate-800 hover:text-amber-300 transition"><i class="fa-solid fa-house"></i>Home</a>
+      <a href = "#about" onclick="handelMenu()" class= "whitespace-nowrap px-3  py-2   rounded-lg hover:bg-slate-800 hover:text-amber-300 transition"> <i class="fa-solid fa-circle-info"></i>About</a>
+      <a href = "#skills"  onclick="handelMenu()" class = "whiespace-nowrap px-3 py-2  rounded-lg hover:bg-slate-800 hover:text-amber-300 transition" ><i class="fa-solid fa-head-side-virus"></i>Skills</a>
+      <a href = "#projects"onclick="handelMenu()"  class = "whitespace-nowrap px-3 py-2 rounded-lg hover:bg-slate-800  hover:text-amber-300"><i class="fa-solid fa-bars-progress"></i>Projects</a>
+      <a href = "#contact"  onclick="handelMenu()" class = "whitespace-nowrap px-3  py-2 rounded-lg hover:bg-slate-800 hover:text-amber-300"><i class="fa-solid fa-circle-user"></i>Contact</a>
+    </div>
+  </header>
+  <hr> 
+
+
+
+<!-- main section -->
+<main class= "w-full max-w-5xl mx-auto px-4 sm:px-4 lg:px-6 space-y-12 sm:space-y-16 lg:space-y-20"> 
+
+<!-- Home Section -->
+  <section class = "pt-10 sm:pt-16 pb-10 py-10 scroll-mt-20" id = "home"> 
+    <div class="flex flex-col items-center  justify-center gap-6 sm:gap-8">
+<!-- div text side   -->
+    <div class="text-center md:text-left order-2 md:order-1 md:order-1 space-y-2 sm:space-y-3">
+      <h1 class = " text-xl  sm:text-2xl md:text-3xl lg:text-4xl font-serif font-bold tracking-tight "> HAY, I'M SHARMIN</h1>
+      <h2 class=" text-amber-300 text-sm sm:text-base md:text-lg leading-relaxed"> Computer Science & Technology (CST) Student | Aspiring UI/UX Designer & Digital Artist </h2>
+      <p class=" text-sm">Current 4th-semester CST diploma student building a strong foundation in programming,
+         data structures and algorithms, UI/UX design with Figma, and visual creativity through graphic design and digital illustrations. 
+         Enthusiastic about turning ideas into clean, thoughtful digital experiences</p>
+    </div>
+<!-- image section     -->
+    <div class= "flex justify-center md:justify-end order-1 md:order-2"> 
+      <img src= "https://uploads.onecompiler.io/459s4fesy/45bq5gmfq/professional%20avtar.jpeg"
+      alt = "Sharmin portrait"
+      class = " w-36 h-36 sm:w-48 sm:h-48 md:w-64 md:h-64 lg:w-72 lg:h-72 rounded-full object-cover  outline-double outline-amber-200 outline-offset-4 ">
+    </div>
+   </div> 
+  </section>
+
+
+<!-- About section -->
+  <section id = "about" class = "py-10 scroll-mt-20">
+    <h2 class="text-xl sm:text-2xl md:text-3xl font-sans font-bold text-center py-1 mb-2">ABOUT ME</h2>
+      <div class="w-full max-w-5xl mx-auto px-3 sm:px-6 py-4 sm:py-8"> 
+
+      <div class = "bg-slate-900  p-4 sm:p-6 md:p-8 rounded-3xl bg-linear-to-bl from-indigo-950/80 via-slate-900 to-zinc-950 border border-slate-500/30 shadow-lg shadow-sky-500/10 transition-all duration-300 ease-out hover:-translate-y-1.5 hover:border-sky-400/50 hover:shadow-xl hover:shadow-sky-500/20"> 
+       <p class="text-base text-sm sm:text-base mt-2"> 
+        <b class = "text-amber-200"> Who I Am:</b> 
+       I am an active Computer Science and Technology (CST) student who enjoys combining logical problem-solving with visual creativity and emerging AI tools. 
+      </p>
+
+      <p class="text-base text-sm sm:text-base mt-2">
+        <b class = "text-amber-200">What I Do & Explore:</b>
+      Alongside my diploma coursework, I practice problem-solving in Java and Python on Codeforces, HackerRank, build web layouts with HTML and Tailwind CSS, design interfaces in Figma, and create posters, logos, and digital illustrations. I also activity explore how generative AI workflows and AI agents can support modern development and productivity.   
+      </p>
+
+      <p class="text-base text-sm sm:text-base mt-2"> <b class = "text-amber-200">My Mindset: </b>
+        I focus on continuous, hands-on learning-earning industry-recognized badges and certificates while building foundational skills from the ground up. 
+      </p>
+    </div>
+    </div>
+  </section>
+
+
+
+<!-- education section -->
+  <section class="py-10 scroll-mt-20"> 
+  <h2 class="text-xl sm:text-2xl md:text-3xl font-sans font-bold text-center py-1 mb-2">EDUCATION</h2>
+    <div class="w-full max-w-5xl mx-auto px-3 sm:px-6 py-4 sm:py-8"> 
+    <div class="bg-slate-900 p-4 sm:p-6 md:p-8 rounded-3xl bg-linear-to-bl from-indigo-950/80 via-slate-900 to-zinc-950 border border-slate-500/30 shadow-lg shadow-sky-500/10 transition-all duration-300 ease-out hover:-translate-y-1.5 hover:border-sky-400/50 hover:shadow-xl hover:shadow-sky-500/20">
+      <div class = "text-base grid grid-cols-1 md:grid-cols-1 gap-4 sm:gap-6"> 
+        <div class = "p-4 md:p-6 rounded-2xl ">
+          <h3 class = " text-base sm:text-xl md:text-2xl font-semibold">Diploma in Engineering-Computer Science & Technology (CST): </h3>
+            <p class = "text-base text-sm sm:text-xl mt-2"> Status: Currently Studying (4th Semester)
+              Academic Perforance: 1st Semester  <b class = "text-amber-200">CGPA 4.00</b> | 3rd Semester  <b class = "text-amber-200">CGPA 3.92</b>
+            </p>
+          </div>
+        
+
+        <div class = "p-4 md:p-6 rounded-2xl ">
+          <h3 class = "text-base sm:text-xl md:text-2xl font-semibold">Higher Secondary Certificate (HSC):</h3>
+          <p class = " text-base text-sm sm:text-xl mt-2">Result: <b class = "text-amber-200">GPA 4.08</b> (Grade A)</p>
+        </div>
+        
+        <div class = "p-4 md:p-6 rounded-2xl ">  
+          <h3  class = "text-base sm:text-xl md:text-2xl font-semibold"> Secondary School Certificate (SSC): </h3>
+        <p class = " text-base text-sm sm:text-xl mt-2"> Result: <b class = "text-amber-200">GPA 4.17</b> (Grade A)</p>
+        </div>
+      </div> 
+    </div>
+    </div>
+  </section>
+
+
+
+
+<!-- certificate  -->
+  <section > 
+  <h2 class="text-xl sm:text-2xl md:text-3xl font-sans font-bold text-center py-1 mb-2"> CERTIFICATE & BADGES</h2>
+    <div class="w-full max-w-5xl mx-auto px-3 sm:px-6 py-4 sm:py-8"> 
+
+    <div class = "bg-slate-900 p-4 sm:p-6 md:p-8 rounded-3xl bg-linear-to-bl from-indigo-950/80 via-slate-900 to-zinc-950 border border-slate-500/30 shadow-lg shadow-sky-500/10 transition-all duration-300 ease-out hover:-translate-y-1.5 hover:border-sky-400/50 hover:shadow-xl hover:shadow-sky-500/20"> 
+      
+      <div>
+        <div class =" grid grid-cols-1 md:grid-cols-1 gap-4 sm:gap-6"> 
+        <h3 class = "text-base sm:text-xl md:text-2xl text-amber-200">Certificate - GP Academy</h3>
+
+        <div class = "p-4 md:p-6 rounded-2xl border border-slate-200 bg-slate-900/70 ">
+          <p class = "text-base text-sm sm:text-base mt-2"><b> Digital Drawing: </b> Verified completion in digital illustration techniques and visual design fundamentals. </p>
+        </div>
+
+        <div class = " p-4 md:p-6 rounded-2xl border border-slate-200 bg-slate-900/70">
+          <p class = " text-base text-sm sm:text-base mt-2"><b> AI Workflows & Agents: </b> Training in designing and using AI-driven workflows and autonomous agent tools.</p> 
+        </div>
+
+        <div class = "p-4 md:p-6 rounded-2xl border border-slate-200 bg-slate-900/70 " > 
+          <p class = "text-base text-sm sm:text-base mt-2"> <b>ATS-Friendly CV Building: </b> Practical certifications in structuring professional, recruiter-ready resumes. </p>
+        </div>
+        </div>
+
+        <br>
+
+        <div class =" grid grid-cols-1 md:grid-cols-1 gap-4 sm:gap-6"> 
+        <h3 class = "text-base sm:text-xl md:text-2xl  text-amber-200">Digital Badges-Microsoft</h3>
+       
+        <div class = "p-4 md:p-6 rounded-2xl border border-slate-200 bg-slate-900/70">
+          <p class = "text-base text-sm sm:text-base mt-2"><b> Introduction to Generative AI and Agents Module: </b> Verified Microsoft badge covering generative AI foundation and agent concepts.  </p>
+        </div>
+
+        <div class = "p-4 md:p-6 rounded-2xl border border-slate-200 bg-slate-900/70">
+          <p class = "text-base text-sm sm:text-base mt-2"><b> AI Agents Architecture: </b> Verified Microsoft badge focusing on how AI agents are structured, connected and orchestrated.  </p>
+        </div>
+        </div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+
+
+
+<!-- skilss section  -->
+<section id = "skills" class = " py-10 scroll-mt-20"> 
+  <div class ="space-y-10">
+<h3 class="text-xl sm:text-2xl md:text-3xl font-sans font-bold text-center py-1 mb-2">SKILLS </h3>
+    <div class="w-full max-w-5xl mx-auto px-3 sm:px-6 py-4 sm:py-8"> 
+    <div class = "bg-slate-900 p-4 sm:p-6 md:p-8  rounded-3xl bg-linear-to-bl from-indigo-950/80 via-slate-900 to-zinc-950 border border-slate-500/30 shadow-lg shadow-sky-500/10 transition-all duration-300 ease-out hover:-translate-y-1.5 hover:border-sky-400/50 hover:shadow-xl hover:shadow-sky-500/20"> 
+        <div class="grid grid-cols-1 md:grid-cols-1 gap-2">
+          <p class = "text-base sm:text-xl md:text-2xl font-bold">Programming & AI Foundations</p>
+          <div class = " p-4 md:p-6 rounded-2xl border border-slate-200 bg-slate-900/70 text-sm sm:text-base mt-2">
+            <p><span class = "font-bold text-amber-200">Languages & Styling: </span><span class = " text-sm mt-1"> Python, Java, C, HTML, CSS, Tailwind CSS</span></p>
+            <p> <span class = "font-bold text-amber-200"> Core Concepts: </span> <span class =" text-sm mt-1"> Data Structures and Algorithms (DSA), foundational AI agents Architecture, AI workflows  </span></p>
+            <p> <span class = "font-bold text-amber-200"> Problem Solving: </span><span class="text-sm mt-1"> ~15 solved problems on Codeforces using Java and Python</span></p>
+          </div>
+      
+          <br>
+            <div class="grid grid-cols-1 md:grid-cols-1 gap-2">
+              <p class = "text-base sm:text-xl md:text-2xl font-bold">Design & Creative</p>
+            <div class =" p-4 md:p-6 rounded-2xl border border-slate-200 bg-slate-900/70 text-sm sm:text-base mt-2">
+              <p><span class = "font-bold text-amber-200">UI/UX Design:</span> <span class = "text-slate-200">Learning wireframing, layout structure, and interface design in <span class = "font-bold">Figma</span></span></p>
+              <p><span class = "font-bold text-amber-200">Graphic Design & Design Art:</span> <span class = "text-slate-200"> Certified in <span class = "font-bold">Digital Drawing</span>; beginner-level experience creating posters, logos, and <span class = "font-bold">digital illustraions</span></span></p>
+            </div>
+          </div>
+          <br> 
+            <div class="grid grid-cols-1 md:grid-cols-1 gap-2">
+              <p class = "text-base sm:text-xl md:text-2xl font-bold">Language Spoken</p>
+            <div class =" p-4 md:p-6 rounded-2xl border border-slate-200 bg-slate-900/70" >
+            <p class="text-slate-200 text-sm sm:text-base mt-2">Bangla, Hindi, English</p>
+            </div>
+            </div>
+        </div> 
+    </div>
+    </div>
+
+<!-- soft skills section -->
+  <h3 class="text-xl sm:text-2xl md:text-3xl font-sans font-bold text-center py-1 mb-2"> SOFT SKILLS </h3>
+    <div class="w-full max-w-5xl mx-auto px-3 sm:px-6 py-4 sm:py-8"> 
+      <div class = "bg-slate-900 p-4 sm:p-6 md:p-8  rounded-3xl bg-linear-to-bl from-indigo-950/80 via-slate-900 to-zinc-950 border border-slate-500/30 shadow-lg shadow-sky-500/10 transition-all duration-300 ease-out hover:-translate-y-1.5 hover:border-sky-400/50 hover:shadow-xl hover:shadow-sky-500/20"> 
+          <div class="grid grid-cols-1 md:grid-cols-1 gap-2">
+            <ul class = " list-disc list-outside pl-5 space-y-2 text-sm text-slate-200 text-sm sm:text-base mt-2">
+              <li>Analytical thinking and step-by-step problem solving</li>
+              <li>Continuous self-learning (evidenced by external cetifiations and badges)</li>
+              <li>Attention to visual detail and layout clarity</li>
+              <li>Time management across semester studies, coding, practice work and art</li>
+              <li>Multilingual communication</li>
+            </ul>  
+          </div>
+     </div>
+   </div>
+  </div> 
+</section>
+
+
+
+<!-- projects section  -->
+<section class = " py-10 scroll-mt-20" id = "projects">
+  <h2 class="text-xl sm:text-2xl md:text-3xl font-sans font-bold text-center py-1 mb-2">PROJECTS</h2>
+    <div class="w-full max-w-5xl mx-auto px-3 sm:px-6 py-4 sm:py-8"> 
+     <div class = "bg-slate-900  p-4 sm:p-6 md:p-8 rounded-3xl bg-linear-to-bl from-indigo-950/80 via-slate-900 to-zinc-950 border border-slate-500/30 shadow-lg shadow-sky-500/10 transition-all duration-300 ease-out hover:-translate-y-1.5 hover:border-sky-400/50 hover:shadow-xl hover:shadow-sky-500/20"> 
+          <div class="grid grid-cols-1 md:grid-cols-1 gap-2">
+            <ul class = " list-disc list-outside pl-5 space-y-2 text-base text-slate-200  text-sm sm:text-base mt-2">
+              <li><span class = "font-bold text-amber-200"> HTML & Tailwinds CSS Mini-Projects:</span> Small web pages and practice interfaces built to strengthen page structure, responsive spacing, and clean styling.</li>
+              <li><span class = "font-bold text-amber-200">Codeforces Problem-Solving Practice:</span>~15 solved problems in Java and Python focused on loops, conditions, arrays, and basic algorithmic thinking.</li>
+              <li><span class = "font-bold text-amber-200">Graphic Design & Digital Art Collection: </span>Certified digital drawings alongside beginner-level posters and logo concepts exploring color balance and visual composition. </li>
+              <li><span class = "font-bold text-amber-200">Figma UI/UX Explorations: </span> Practice app screens and web layouts created while learning user-centered design principles. </li>
+            </ul>  
+          </div>
+     </div>    
+     </div>
+</section>
+
+
+
+<!-- contact section -->
+<section class = "py-10 scroll-mt-20" id = "contact">
+  <h2 class="text-xl sm:text-2xl md:text-3xl font-sans font-bold text-center py-1 mb-2">CONTACT</h2>
+    <div class="w-full max-w-5xl mx-auto px-3 sm:px-6 py-4 sm:py-8"> 
+      <div class = "bg-slate-900 p-4 sm:p-6 md:p-8 rounded-3xl bg-linear-to-bl from-indigo-950/80 via-slate-900 to-zinc-950 border border-slate-500/30 shadow-lg shadow-sky-500/10 transition-all duration-300 ease-out hover:-translate-y-1.5 hover:border-sky-400/50 hover:shadow-xl hover:shadow-sky-500/20"> 
+        <p class = "text-sm sm:text-base"><i class="fa-solid fa-envelope"> </i>  sharminbe2266@gmail.com</p>
+        <p class = "text-sm sm:text-base"><i class="fa-brands fa-linkedin-in"></i> https://surl.li/flprsn</p>
+        <p class = "text-sm sm:text-base"><i class="fa-brands fa-instagram"></i> @Syntaxsiren4</p>
+        <br>
+        <p class = "text-base text-slate-200 text-sm sm:text-base mt-2"><span class="font-bold">Collaboration Note:</span> Open to beginner-friendly projects, design feedback, AI workflow discussions, and creative collaborations alongside my 4th-semester studies.</p>
+      </div>
+    </div>   
+</section>
+</main>
+
+<!-- Footer -->
+  <footer class="border-t border-slate-800 py-6 text-center text-xs sm:text-sm text-slate-400">
+    © 2026 All rights reserved.
+  </footer>
+
+<!-- java script section for the button -->
+    <script src ="script.js"></script>
+<script>
+  function toggleMobileMenu() {
+    const menu = document.getElementById("mobile-menu");
+    if (!menu) return;
+    const isHidden = menu.classList.contains("hidden");
+    menu.classList.toggle("hidden", !isHidden);
+    menu.classList.toggle("flex", isHidden);
+  }
+
+  function closeMobileMenu() {
+    const menu = document.getElementById("mobile-menu");
+    if (!menu) return;
+    menu.classList.add("hidden");
+    menu.classList.remove("flex");
+  }
+</script>
+
+  </body>
+</html>
